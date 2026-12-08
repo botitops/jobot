@@ -1,25 +1,25 @@
-# Pull del dia 2026-12-06 (corrida 2026-12-07 04:24 UTC)
+# Pull del dia 2026-12-07 (corrida 2026-12-08 08:24 UTC)
 
-Traidos: 2973 | En ventana: 1620 | Ya vistos: 835 | Nuevos: 785
+Traidos: 3024 | En ventana: 1491 | Ya vistos: 582 | Nuevos: 909
 
 | fuente | traidos | en ventana | nuevos | error |
 |---|---|---|---|---|
-| remoteok | 99 | 15 | 13 |  |
+| remoteok | 100 | 14 | 13 |  |
 | workingnomads | 37 | 0 | 0 |  |
-| himalayas | 600 | 500 | 447 |  |
+| himalayas | 600 | 500 | 440 |  |
 | remotive | 14 | 0 | 0 |  |
-| jobicy | 100 | 100 | 91 |  |
-| arbeitnow | 72 | 32 | 13 |  |
-| weworkremotely | 1202 | 124 | 70 |  |
-| remoterocketship | 440 | 440 | 43 |  |
-| jobgether | 78 | 78 | 1 |  |
-| dailyremote | 232 | 232 | 89 |  |
+| jobicy | 100 | 0 | 0 |  |
+| arbeitnow | 63 | 31 | 17 |  |
+| weworkremotely | 1239 | 85 | 58 |  |
+| remoterocketship | 435 | 435 | 191 |  |
+| jobgether | 118 | 118 | 29 |  |
+| dailyremote | 239 | 239 | 152 |  |
 | nodesk ⚠️ | 0 | 0 | 0 | RuntimeError('0 avisos; 200 https://nodesk.co/remote-jobs/ | 200 https://nodesk.co/remote-jobs/europe/') |
-| euremotejobs ⚠️ | 0 | 0 | 0 | RuntimeError('0 avisos; 202 https://euremotejobs.com/') |
-| 4dayweek | 50 | 50 | 18 |  |
-| jobspresso ⚠️ | 0 | 0 | 0 | RuntimeError('HTTP 403 en https://jobspresso.co/?feed=job_feed') |
-| remotifyeurope | 31 | 31 | 0 |  |
-| topcsjobs | 2 | 2 | 0 |  |
+| euremotejobs ⚠️ | 0 | 0 | 0 | RuntimeError('0 avisos; 520 https://euremotejobs.com/') |
+| 4dayweek | 50 | 50 | 8 |  |
+| jobspresso | 10 | 0 | 0 |  |
+| remotifyeurope ⚠️ | 0 | 0 | 0 | RuntimeError('0 avisos; 503 https://remotifyeurope.com/') |
+| topcsjobs | 3 | 3 | 1 |  |
 | remotefirstjobs | 16 | 16 | 0 |  |
 | trulyremotework ⚠️ | 0 | 0 | 0 | RuntimeError('0 avisos; 200 https://trulyremotework.com/') |
 | startupjobs ⚠️ | 0 | 0 | 0 | RuntimeError('0 avisos; 403 https://startup.jobs/?remote=true') |
