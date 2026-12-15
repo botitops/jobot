@@ -1,24 +1,24 @@
-# Pull del dia 2026-12-13 (corrida 2026-12-14 10:54 UTC)
+# Pull del dia 2026-12-14 (corrida 2026-12-15 16:54 UTC)
 
-Traidos: 3016 | En ventana: 1133 | Ya vistos: 622 | Nuevos: 511
+Traidos: 2516 | En ventana: 870 | Ya vistos: 195 | Nuevos: 675
 
 | fuente | traidos | en ventana | nuevos | error |
 |---|---|---|---|---|
-| remoteok | 100 | 4 | 3 |  |
-| workingnomads | 37 | 0 | 0 |  |
-| himalayas | 600 | 340 | 259 |  |
-| remotive | 12 | 0 | 0 |  |
+| remoteok | 100 | 15 | 14 |  |
+| workingnomads | 39 | 1 | 0 |  |
+| himalayas | 600 | 460 | 417 |  |
+| remotive | 11 | 0 | 0 |  |
 | jobicy | 100 | 0 | 0 |  |
-| arbeitnow | 99 | 15 | 10 |  |
-| weworkremotely | 1322 | 38 | 27 |  |
-| remoterocketship | 400 | 400 | 87 |  |
+| arbeitnow | 82 | 35 | 21 |  |
+| weworkremotely | 1237 | 22 | 21 |  |
+| remoterocketship ⚠️ | 0 | 0 | 0 | RuntimeError('0 avisos; 403 https://www.remoterocketship.com/jobs/account-manager/ | 403 https://www.remoterocketship.com/jobs/customer-success-manager/ | 403 https://www.remoterocketship.com/jobs/cli |
 | jobgether ⚠️ | 0 | 0 | 0 | RuntimeError('0 avisos; 403 https://jobgether.com/remote-jobs/emea/account-manager | 403 https://jobgether.com/remote-jobs/emea/customer-success-manager | 403 https://jobgether.com/remote-jobs/emea/cl |
-| dailyremote | 235 | 235 | 113 |  |
+| dailyremote | 236 | 236 | 161 |  |
 | nodesk ⚠️ | 0 | 0 | 0 | RuntimeError('0 avisos; 200 https://nodesk.co/remote-jobs/ | 200 https://nodesk.co/remote-jobs/europe/') |
-| euremotejobs ⚠️ | 0 | 0 | 0 | RuntimeError('0 avisos; 520 https://euremotejobs.com/') |
-| 4dayweek | 50 | 50 | 12 |  |
+| euremotejobs ⚠️ | 0 | 0 | 0 | RuntimeError('0 avisos; 202 https://euremotejobs.com/') |
+| 4dayweek | 50 | 50 | 18 |  |
 | jobspresso | 10 | 0 | 0 |  |
-| remotifyeurope | 32 | 32 | 0 |  |
+| remotifyeurope | 32 | 32 | 23 |  |
 | topcsjobs | 2 | 2 | 0 |  |
 | remotefirstjobs | 17 | 17 | 0 |  |
 | trulyremotework ⚠️ | 0 | 0 | 0 | RuntimeError('0 avisos; 200 https://trulyremotework.com/') |
