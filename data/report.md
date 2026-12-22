@@ -1,26 +1,26 @@
-# Pull del dia 2026-12-20 (corrida 2026-12-21 02:26 UTC)
+# Pull del dia 2026-12-21 (corrida 2026-12-22 04:02 UTC)
 
-Traidos: 2358 | En ventana: 1052 | Ya vistos: 394 | Nuevos: 658
+Traidos: 2263 | En ventana: 996 | Ya vistos: 314 | Nuevos: 682
 
 | fuente | traidos | en ventana | nuevos | error |
 |---|---|---|---|---|
-| remoteok | 99 | 6 | 6 |  |
-| workingnomads | 38 | 0 | 0 |  |
-| himalayas | 600 | 560 | 422 |  |
-| remotive | 14 | 0 | 0 |  |
-| jobicy | 100 | 100 | 84 |  |
-| arbeitnow | 89 | 23 | 12 |  |
-| weworkremotely | 1058 | 3 | 3 |  |
+| remoteok | 99 | 10 | 10 |  |
+| workingnomads | 39 | 1 | 0 |  |
+| himalayas | 520 | 460 | 399 |  |
+| remotive | 13 | 0 | 0 |  |
+| jobicy | 100 | 100 | 67 |  |
+| arbeitnow | 92 | 31 | 19 |  |
+| weworkremotely | 1043 | 37 | 29 |  |
 | remoterocketship ⚠️ | 0 | 0 | 0 | RuntimeError('0 avisos; 403 https://www.remoterocketship.com/jobs/account-manager/ | 403 https://www.remoterocketship.com/jobs/customer-success-manager/ | 403 https://www.remoterocketship.com/jobs/cli |
 | jobgether ⚠️ | 0 | 0 | 0 | RuntimeError('0 avisos; 403 https://jobgether.com/remote-jobs/emea/account-manager | 403 https://jobgether.com/remote-jobs/emea/customer-success-manager | 403 https://jobgether.com/remote-jobs/emea/cl |
-| dailyremote | 234 | 234 | 84 |  |
+| dailyremote | 230 | 230 | 144 |  |
 | nodesk ⚠️ | 0 | 0 | 0 | RuntimeError('0 avisos; 200 https://nodesk.co/remote-jobs/ | 200 https://nodesk.co/remote-jobs/europe/') |
-| euremotejobs ⚠️ | 0 | 0 | 0 | RuntimeError('0 avisos; 202 https://euremotejobs.com/') |
-| 4dayweek | 50 | 50 | 21 |  |
+| euremotejobs ⚠️ | 0 | 0 | 0 | RuntimeError('0 avisos; 520 https://euremotejobs.com/') |
+| 4dayweek | 50 | 50 | 3 |  |
 | jobspresso | 10 | 10 | 10 |  |
-| remotifyeurope | 31 | 31 | 14 |  |
+| remotifyeurope | 31 | 31 | 0 |  |
 | topcsjobs | 2 | 2 | 0 |  |
-| remotefirstjobs | 17 | 17 | 0 |  |
+| remotefirstjobs | 18 | 18 | 0 |  |
 | trulyremotework ⚠️ | 0 | 0 | 0 | RuntimeError('0 avisos; 200 https://trulyremotework.com/') |
 | startupjobs ⚠️ | 0 | 0 | 0 | RuntimeError('0 avisos; 403 https://startup.jobs/?remote=true') |
-| dynamitejobs | 16 | 16 | 2 |  |
+| dynamitejobs | 16 | 16 | 1 |  |
